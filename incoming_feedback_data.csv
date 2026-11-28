@@ -1,0 +1,3 @@
+airline,from,to,class,stop,day_of_week,dep_time_block,arr_time_block,duration_mins,days_left,predicted_price_inr,exchange_rate,predicted_price_ngn,actual_price
+Air India,Mumbai,Delhi,Economy,1-stop,Friday,Morning,Evening,300.0,3,13895.595098345208,14.6707,203858.11,0.0
+Air India,Mumbai,Delhi,Business,2-stop,Thursday,Afternoon,Morning,500.0,7,45944.90515031302,14.61457,671465.03,0.0

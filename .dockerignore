@@ -1,0 +1,4 @@
+__pycache__
+*.ipynb
+.git
+incoming_feedback_data.csv
